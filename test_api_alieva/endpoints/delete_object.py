@@ -3,6 +3,7 @@ import requests
 
 from test_api_alieva.endpoints.endpoint import Endpoint
 
+
 class DeleteObject(Endpoint):
 
     @allure.step('delete object')

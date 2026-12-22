@@ -1,13 +1,11 @@
 import allure
 
 
-
 class Endpoint:
     url = 'http://objapi.course.qa-practice.com/object'
     headers = {'Content-Type': 'application/json'}
     full_response = None
     json_response_from_service = None
-
 
     @allure.step('check status code is ok')
     def check_status_code_ok(self):
@@ -24,4 +22,3 @@ class Endpoint:
     @allure.step('Check that data test field is correct')
     def check_data_test_is_correct(self, value):
         assert self.json_response_from_service['data']['test'] == value, 'Data test is not correct'
-
